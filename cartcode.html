@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cards</title>
+
+<style>
+body{
+    background-color: rgb(139, 255, 184);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.wrapper{
+    display: flex;
+    gap: 60px;
+}
+
+
+.docy,
+.king{
+    width: 260px;
+    height: 360px;
+    position: relative;
+    perspective: 1000px;
+}
+
+
+.doctor,
+.shah{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 20px;
+    backface-visibility: hidden;
+    transition: transform 1s;
+    box-shadow: 10px 10px 15px rgba(0,0,0,0.4);
+}
+
+.doctor img,
+.posht img,
+.shah img,
+.posht2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+
+.posht,
+.posht2{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 20px;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: transform 1s;
+}
+
+
+.docy:hover .doctor{
+    transform: rotateY(180deg);
+}
+.docy:hover .posht{
+    transform: rotateY(360deg);
+}
+
+
+.king{
+    transform: rotateY(180deg);
+}
+
+
+.king:hover .shah{
+    transform: rotateY(180deg);
+}
+.king:hover .posht2{
+    transform: rotateY(360deg);
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="docy">
+        <div class="doctor">
+            <img src="./nody-دانلود-ورق-بازی-1633206988.png">
+        </div>
+        <div class="posht">
+            <img src="./images (2).jfif">
+        </div>
+    </div>
+
+    <div class="king">
+        <div class="shah">
+            <img src="./nody-ورق-بازی-1625364742.png">
+        </div>
+        <div class="posht2">
+            <img src="./715SYCWRNrS.jpg">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
